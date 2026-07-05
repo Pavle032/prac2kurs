@@ -1,0 +1,8 @@
+{
+  "YOLOv8": {"mAP50": 0.7253, "mAP": 0.58, "params_M": 3.0, "time_s": null},
+  "RetinaNet": {"mAP50": 0.7037, "mAP": 0.5176, "params_M": 32.3, "time_s": 7654.0},
+  "Faster R-CNN": {"mAP50": 0.6997, "mAP": 0.5182, "params_M": 41.3, "time_s": 12427.3},
+  "SSD": {"mAP50": 0.6784, "mAP": 0.491, "params_M": 24.0, "time_s": 4434.2},
+  "EfficientDet-D0": {"mAP50": 0.6776, "mAP": 0.5327, "params_M": 3.8, "time_s": null},
+  "DETR": {"mAP50": 0.5863, "mAP": 0.3568, "params_M": 41.5, "time_s": null}
+}

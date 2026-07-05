@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Data (не коммитим тяжёлые данные)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.npz
+docs/
+
+# Веса моделей
+*.pth
+*.pt
+*.ckpt
+
+# OS
+.DS_Store
